@@ -1,0 +1,6 @@
+# Archivos generados por exportar_materiales.rb
+convertidos/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
